@@ -1,6 +1,6 @@
 cask "macspaces" do
-  version "4.40"
-  sha256 "e13b17929ba67c50ebc4b84865a78da008fd2774a97f157060e5a8178712562c"
+  version "4.41"
+  sha256 "163e94be0d515e27cc3af837ec186b1c517bf6144663f759f1cde275ad70e8e7"
 
   url "https://github.com/zlichtman/MacSpaces/releases/download/v#{version}/MacSpaces.dmg"
   name "MacSpaces"
